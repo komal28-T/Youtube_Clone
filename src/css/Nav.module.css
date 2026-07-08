@@ -1,0 +1,93 @@
+.navbar{
+    /* border: solid green; */
+    height: 10%;
+    /* background-color: green; */
+    background-color:white;
+
+}
+.section{
+    /* border: solid black; */
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+}
+.SearchBox{
+    /* border: solid grey; */
+    width: 60vw;
+    height: 70%;
+       display: flex;
+    justify-content: center;
+    align-items: center;
+    color:"white"
+
+}
+.SearchBoxChild{
+    width: 70%;
+    border: 0.1px solid rgb(241, 236, 236);
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 28px;
+    border: solid rgb(177, 172, 172);
+}
+.input{
+    width: 100%;
+    height: 100%;
+    font-size: 20px;
+
+    border: none;
+    outline: none;
+   
+    padding-left: 10px;
+     border-top-left-radius: 28px;
+    border-bottom-left-radius: 28px;
+
+}
+.btnSearch{
+    border: none;
+    width: 50px;
+    height: 100%;
+    background-color: #f1ebeb;
+    color: rgb(19, 19, 19);
+    border-top-right-radius: 28px;
+    border-bottom-right-radius: 28px;
+}
+.bellParent{
+    /* border: solid; */
+    width:20vw;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 100%;
+}
+
+.createPlus{
+    /* border: solid yellow; */
+    display: flex;
+    padding: 5px 10px;
+    border-radius: 25px;
+    color: rgb(28, 28, 28);
+    background-color: #ddd6d6;
+    
+    justify-content: space-evenly;
+    width: 35%;
+    height: 70% ;
+    align-items: center;
+    font-weight: 700;
+}
+.profile{
+    /* border: solid; */
+    height: 50px;
+    width: 50px;
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #00887A;
+    color: white;
+
+}
+
